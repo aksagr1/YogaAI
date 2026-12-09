@@ -5,7 +5,15 @@ from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
-ROOT_DIR = Path(__file__).resolve().parents[3]
+def _resolve_root_dir() -> Path:
+    """Resolve data root in both monorepo (<repo>/backend/app/...) and Docker (/app/app/...)."""
+    container_root = Path(__file__).resolve().parents[2]
+    if (container_root / "data").exists():
+        return container_root
+    return Path(__file__).resolve().parents[3]
+
+
+ROOT_DIR = _resolve_root_dir()
 
 
 class Settings(BaseSettings):
