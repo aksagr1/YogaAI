@@ -1,0 +1,1 @@
+"""YogaAI Backend Application."""

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-alabaster: #F7F9F5;
+  --color-forest: #0F1A14;
+  --color-sage: #2D5A3C;
+  --color-sage-soft: #E8F0EA;
+  --color-terracotta: #C88A36;
+  --color-skymist: #6B8E9B;
+  --color-moss: #556B2F;
+  --color-leaf-border: #E2E8DF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F9F5;
+    color: #1A261F;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  html.dark body {
+    background-color: #0F1A14;
+    color: #ECF2ED;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.botanical-canvas {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(45, 90, 60, 0.08), transparent 38%),
+    radial-gradient(circle at 88% 14%, rgba(200, 138, 54, 0.07), transparent 34%),
+    radial-gradient(circle at 50% 92%, rgba(107, 142, 155, 0.06), transparent 42%);
+}
+
+html.dark .botanical-canvas {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(74, 145, 98, 0.14), transparent 40%),
+    radial-gradient(circle at 88% 14%, rgba(200, 138, 54, 0.09), transparent 35%),
+    radial-gradient(circle at 50% 92%, rgba(107, 142, 155, 0.08), transparent 44%);
+}
+
+input[type="range"] {
+  height: 6px;
+  border-radius: 9999px;
+}
