@@ -1,10 +1,13 @@
 # YogaAI & FoodAI — Clinical Ayurvedic Yoga & Indian Diet Prescriber
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-yoga--ai--beige.vercel.app-2D5A3C?style=for-the-badge&logo=vercel)](https://yoga-ai-beige.vercel.app/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.12-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React%2019-Vite%20%2B%20TypeScript-61DAFB?style=flat-square&logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-38B2AC?style=flat-square&logo=tailwindcss)](https://tailwindcss.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-3ECF8E?style=flat-square&logo=supabase)](https://supabase.com/)
 [![Gemini AI](https://img.shields.io/badge/Gemini-Multimodal%20Cascade-4285F4?style=flat-square&logo=google)](https://ai.google.dev/)
+
+> **Live Application:** **[https://yoga-ai-beige.vercel.app/](https://yoga-ai-beige.vercel.app/)** *(Frontend on Vercel · FastAPI Backend on Render · PostgreSQL on Supabase)*
 
 **YogaAI** is a full-stack clinical wellness application that unifies **Ayurvedic Tridosha constitutional wisdom**, **deterministic medical contraindication guardrails**, **Indian home-kitchen nutrition (`FoodAI`)**, and **resilient multimodal Gemini AI reasoning**.
 
@@ -50,6 +53,8 @@ Pure LLM prompts are unsafe for therapeutic movement prescriptions because gener
 ---
 
 ## System Architecture
+
+![YogaAI & FoodAI System Architecture](docs/system-architecture.png)
 
 ```mermaid
 flowchart LR
@@ -103,6 +108,8 @@ YogaAI/
 ├── .env.example
 ├── .gitignore
 ├── render.yaml                         # Render Web Service blueprint
+├── docs/
+│   └── system-architecture.png         # System design & data flow diagram
 ├── data/
 │   ├── asanas_seed.json                # 75 curated yoga poses, pranayama & dhyana
 │   └── indian_foods_seed.json          # 27 Indian Ayurvedic home dishes & herbal tonics
